@@ -1,0 +1,29 @@
+ingest_url: "https://<api-id>.execute-api.eu-north-1.amazonaws.com/measurements"
+
+duration_seconds: 300
+stats_interval_seconds: 10
+request_timeout_seconds: 5
+anomaly_probability: 0.005
+
+sensors:
+  - sensor_id: temp-001
+    sensor_type: temperature
+    unit: C
+    interval_ms: 50
+    location: {lat: 50.4501, lon: 30.5234}
+  - sensor_id: hum-001
+    sensor_type: humidity
+    unit: "%"
+    interval_ms: 70
+    location: {lat: 50.4511, lon: 30.5244}
+  - sensor_id: light-001
+    sensor_type: light
+    unit: lx
+    interval_ms: 100
+    location: {lat: 50.4521, lon: 30.5254}
+
+camera:
+  enabled: false
+  sensor_id: cam-001
+  interval_seconds: 15
+  location: {lat: 50.4531, lon: 30.5264}

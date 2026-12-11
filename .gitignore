@@ -1,0 +1,17 @@
+emulator/config.yaml
+*.env
+.env*
+*.tfvars
+!*.tfvars.example
+
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+terraform/build/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*tfplan

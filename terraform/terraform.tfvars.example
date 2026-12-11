@@ -1,0 +1,3 @@
+region      = "eu-north-1"
+project     = "iot-lab3"
+alarm_email = ""
